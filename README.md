@@ -108,7 +108,7 @@
 | 104 | 000,051,310 | 2022 | doxbin.org | Doxbin Database | [点击下载](https://9vms.com/databases/showthread.php?tid=9049666) |
 | 105 | 288,584,667 | 2015 | 163.com|126.com | NetEase Database | [点击下载](https://9vms.com/databases/showthread.php?tid=3729650) |
 | 106 | 000,161,412 | 2015 | gfuel.com | G FUEL Database | [点击下载](https://9vms.com/databases/showthread.php?tid=4954582) |
-| 107 | 008,032,404 | 2021 | dailyquiz.me|thiscrush.com | Daily Quiz Database | [点击下载](https://9vms.com/databases/showthread.php?tid=7136335) |
+| 107 | 008,032,404 | 2021 | dailyquiz.me|thiscrush.com | [点击下载](https://9vms.com/databases/showthread.php?tid=7136335) |
 | 108 | 137,272,116 | 2019 | canva.com | Canva Database | [点击下载](https://9vms.com/databases/showthread.php?tid=7840436) |
 | 109 | 024,386,039 | 2019 | luminpdf.com | Lumin PDF Database | [点击下载](https://9vms.com/databases/showthread.php?tid=1938679) |
 | 110 | 002,330,735 | 2020 | glofox.com | GloFox Database | [点击下载](https://9vms.com/databases/showthread.php?tid=5791039) |
